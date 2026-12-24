@@ -15,7 +15,7 @@ if not DATA.exists():
 df=pd.read_csv(DATA,parse_dates=['created_ist','week_start'])
 df=df[df.since_launch.astype(str).str.lower().isin(['true','1'])].copy()
 df['hour_band']=df.hour_band.astype(str)
-df['experiment_group']=df.customer_id.map(pd.read_csv('data/raw/experiment_assignment.csv').set_index('customer_id').experiment_group)
+df['experiment_group']=df.customer_id.map(pd.read_csv('experiment_assignment.csv').set_index('customer_id').experiment_group)
 city_opts=sorted(df.city_clean.dropna().unique())
 band_opts=sorted(df.hour_band.dropna().unique())
 week_opts=sorted(df.week_start.astype(str).unique())
