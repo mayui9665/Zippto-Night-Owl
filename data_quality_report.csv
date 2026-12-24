@@ -1,0 +1,7 @@
+Issue,Count
+Raw order rows,340249
+Duplicate order rows,3702
+UTC timestamp rows,102224
+Test orders,917
+City spelling variations,13
+Refund/negative GMV rows,10128

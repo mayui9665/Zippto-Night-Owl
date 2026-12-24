@@ -1,0 +1,17 @@
+issue_or_stage,rows_or_count,detail,fix_or_definition
+Raw order rows,340249,"340,249",Starting population
+Duplicate order rows removed,3702,"3,702 duplicated order IDs",Kept one canonical row per order_id; app row preferred after checking duplicate transaction identity
+Unique order rows after deduplication,336547,"336,547",One row per order_id
+Rows with city normalization required (raw),102359,"101,201 after deduplication","Trimmed whitespace, case-folded and mapped aliases to four canonical cities"
+UTC timestamp rows (raw),102224,"102,224",Parsed UTC Z timestamps then added 5 hours 30 minutes to get IST
+Naive IST timestamp rows (raw),238025,"238,025",Kept as IST based on source_system=app and dataset documentation
+Raw test order rows,917,917,Flagged by is_test=True before deduplication
+Test order rows after deduplication,900,870 delivered test rows,Removed is_test=True rows from analysis population
+Raw refund rows,10128,"10,128",Negative-GMV REFUNDED records before deduplication
+Refund rows after deduplication,10005,"10,005",Kept separately; negative GMV converted to positive refund_gmv and linked using -R suffix
+Conflicting duplicate groups,0,0,Duplicate pairs agree on transaction fields after UTC-to-IST normalization
+Cancelled rows after deduplication,8691,"8,691",Excluded; analysis requires delivered orders
+Delivered rows after deduplication,317851,"317,851",Before excluding delivered test orders
+Clean delivered orders,316981,"316,981",Delivered + non-test + deduplicated
+Missing parsed timestamps,0,0,No missing timestamp after mixed-format parsing
+Unmapped city values after mapping,0,0,All rows mapped to canonical city
