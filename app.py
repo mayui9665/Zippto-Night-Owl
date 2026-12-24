@@ -6,7 +6,7 @@ from pathlib import Path
 st.set_page_config(page_title="Zippto Night Owl",layout="wide")
 st.title("Zippto Night Owl | Night vs Day Economics")
 st.caption("Analysis uses cleaned, delivered, non-test orders. Timestamps are IST.")
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent
 DATA = BASE_DIR / "cleaned_delivered_orders.csv.gz"
 
 if not DATA.exists():
