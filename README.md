@@ -59,9 +59,9 @@ Night orders are higher on-time than day orders but have lower AOV and higher re
 AI assisted with code scaffolding, query drafting and interpretation prompts. Outputs were checked with row-count reconciliations, duplicate-ID checks, independent SQL aggregation and statistical tests. One detected failure mode: default timestamp format inference can silently coerce one of the two timestamp formats to missing values. The pipeline explicitly uses `format='mixed'`, verifies zero missing parsed timestamps and converts UTC before night classification.
 
 ## Public links to add before submission
-- GitHub repository: TODO
-- Live Streamlit dashboard: TODO (deploy `dashboard/app.py` on Streamlit Community Cloud)
-- Report PDF: included under `reports/Final_Analysis_Report.pdf`
+- GitHub repository: https://github.com/mayui9665/Zippto-Night-Owl
+- Live Streamlit dashboard: https://zippto-night-owl-fnaxy6ugacknunhdajgrge.streamlit.app/
+- Report PDF: Final_Analysis_Report.pdf, CFO_Memo.pdf as available in the repository.
 
 ## Publish the dashboard
 1. Push this repository to GitHub and make it public.
