@@ -23,7 +23,7 @@ Python, Pandas, NumPy, SciPy, Matplotlib, Jupyter Notebook, SQL (MySQL 8), Strea
 - `notebooks/Zippto_Night_Owl_Analysis.ipynb`: end-to-end analysis notebook
 - `notebooks/analysis_pipeline.py`: reproducible cleaning pipeline
 - `sql/Zippto_Business_Questions.sql`: SQL queries for all 12 questions and experiment metrics
-- `dashboard/app.py`: interactive Streamlit dashboard
+- `app.py`: interactive Streamlit dashboard
 - `reports/`: final report and one-page CFO memo
 
 ## Run locally
@@ -32,7 +32,7 @@ Python, Pandas, NumPy, SciPy, Matplotlib, Jupyter Notebook, SQL (MySQL 8), Strea
 3. Run `pip install -r requirements.txt`.
 4. From the repository root, run `python notebooks/analysis_pipeline.py` if you want to reproduce the cleaning outputs.
 5. Open `notebooks/Zippto_Night_Owl_Analysis.ipynb` in Jupyter and run all cells.
-6. Run the dashboard with `streamlit run dashboard/app.py`. The app reads the compressed cleaned CSV directly.
+6. Run the dashboard with `streamlit run app.py`. The app reads the compressed cleaned CSV directly.
 
 ## Data cleaning decisions
 1. Deduplicate on `order_id` (3,702 extra rows removed). Duplicated rows are cross-system copies; app-native IST row is retained when present.
