@@ -8,7 +8,7 @@ st.title("Zippto Night Owl | Night vs Day Economics")
 st.caption("Analysis uses cleaned, delivered, non-test orders. Timestamps are IST.")
 DATA=Path("data/processed/cleaned_delivered_orders.csv.gz")
 if not DATA.exists():
-    st.error("Missing data/processed/cleaned_delivered_orders.csv. Run the notebook or analysis pipeline first.")
+    st.error("Missing data/processed/cleaned_delivered_orders.csv.gz Run the notebook or analysis pipeline first.")
     st.stop()
 df=pd.read_csv(DATA,parse_dates=['created_ist','week_start'])
 df=df[df.since_launch.astype(str).str.lower().isin(['true','1'])].copy()
